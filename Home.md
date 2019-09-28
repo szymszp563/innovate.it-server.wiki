@@ -39,7 +39,7 @@ Welcome to the innovate.it-server wiki!
 `}`
 
 **Get investitions with city OR creator username:**
-`GET /api/investitions` with body:
+`POST /api/investitions` with body:
 
 `{ `
 `"city": "city"`
