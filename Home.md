@@ -48,7 +48,7 @@ Welcome to the innovate.it-server wiki!
 `}`
 
 **Get investitions graded by user:**
-`GET /investitions/{username}`
+`GET /api/investitions/{username}`
 
 **Get image ids list for investition:**
 `GET /urls/images/{investition_id}` 
