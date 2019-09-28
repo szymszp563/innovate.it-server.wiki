@@ -11,3 +11,23 @@ POST /auth/registration with body:
 String password,
 
 String authority}
+
+Add investition  POST /api/investition with request body:
+
+{
+
+     "title": "title",
+
+
+    "description": "desc",
+
+
+    "images": [{ "name": "name",
+
+
+    "data": "data"}],
+
+
+    "creator": "creator"
+
+}
