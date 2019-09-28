@@ -31,8 +31,6 @@ Welcome to the innovate.it-server wiki!
     `"creator": "creator"`
 
     `"places": [{ "name": "name",`
-
-
     `"longitude": "longitude",
      "latitude": "latitude"}],`
 
