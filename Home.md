@@ -47,6 +47,9 @@ Welcome to the innovate.it-server wiki!
 `"creator": "creator"`
 `}`
 
+**Get investitions graded by user:**
+`GET /investitions/{username}`
+
 **Get image ids list for investition:**
 `GET /urls/images/{investition_id}` 
 results in JSON property imageIds
