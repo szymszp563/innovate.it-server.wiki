@@ -33,9 +33,9 @@ Welcome to the innovate.it-server wiki!
 `}`
 
 **Get image ids list for investition:**
-`GET /urls/images/{id}` 
+`GET /urls/images/{investition_id}` 
 
 **Get image data and name:**
-`GET /urls/image/{id}`
+`GET /urls/image/{image_id}`
 reutrns json with string name and string data
 
