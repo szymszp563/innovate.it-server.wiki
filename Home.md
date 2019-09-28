@@ -33,10 +33,7 @@ Welcome to the innovate.it-server wiki!
 `}`
 
 **Get image ids list for investition:**
-`GET /urls/images` with body:
-`{`
-    `id: 2`
-`}`
+`GET /urls/images/{id}` 
 
 **Get image data and name:**
 `GET /urls/image/{id}`
