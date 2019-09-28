@@ -30,9 +30,11 @@ Welcome to the innovate.it-server wiki!
 
     `"creator": "creator"`
 
-    `"place": { "name": "name",`
+    `"place": 
+      { "name": "name",`
     `"longitude": "longitude",
-     "latitude": "latitude"},`
+     "latitude": "latitude"
+      }`
 
 `}`
 
