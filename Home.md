@@ -38,7 +38,13 @@ Welcome to the innovate.it-server wiki!
 
 `}`
 
+**Get investitions with city OR creator username:**
+`GET /api/investitions` with body:
 
+`{ `
+`"city": "city",`
+`"creator": "creator"`
+`}`
 
 **Get image ids list for investition:**
 `GET /urls/images/{investition_id}` 
