@@ -1,9 +1,9 @@
 Welcome to the innovate.it-server wiki!
 
-Check connection:
+**Check connection:**
 `GET /api/hello` -> returns `"Hello world"`
 
-Registration:
+**Registration:**
 `POST /auth/registration` with body:
 
 `{String username,`
@@ -12,7 +12,7 @@ Registration:
 
 `String authority}`
 
-Add investition  `POST /api/investition` with request body:
+**Add investition;**  `POST /api/investition` with request body:
 
 `{`
 
@@ -31,3 +31,14 @@ Add investition  `POST /api/investition` with request body:
     `"creator": "creator"`
 
 `}`
+
+**Get image ids list for investition:**
+`GET /urls/images` with body:
+`{`
+    `id: 2`
+`}`
+
+**Get image data and name:**
+`GET /urls/image/{id}`
+reutrns json with string name and string data
+
