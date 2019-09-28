@@ -5,6 +5,7 @@ GET /api/hello -> returns "Hello world"
 
 Registration:
 POST /auth/registration with body:
+
 {String username,
 
 String password,
