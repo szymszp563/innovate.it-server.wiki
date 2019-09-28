@@ -30,11 +30,13 @@ Welcome to the innovate.it-server wiki!
 
     `"creator": "creator"`
 
-    `"places": [{ "name": "name",`
+    `"place": { "name": "name",`
     `"longitude": "longitude",
-     "latitude": "latitude"}],`
+     "latitude": "latitude"},`
 
 `}`
+
+
 
 **Get image ids list for investition:**
 `GET /urls/images/{investition_id}` 
