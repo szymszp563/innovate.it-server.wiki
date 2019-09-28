@@ -42,7 +42,7 @@ Welcome to the innovate.it-server wiki!
 `GET /api/investitions` with body:
 
 `{ `
-`"city": "city",`
+`"city": "city"`
 **/*OR*/**
 `"creator": "creator"`
 `}`
