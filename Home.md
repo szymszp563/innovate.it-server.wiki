@@ -34,8 +34,10 @@ Welcome to the innovate.it-server wiki!
 
 **Get image ids list for investition:**
 `GET /urls/images/{investition_id}` 
+results in JSON property imageIds
 
 **Get image data and name:**
 `GET /urls/image/{image_id}`
 reutrns json with string name and string data
+results in JSON property imageDto
 
