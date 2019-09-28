@@ -43,6 +43,7 @@ Welcome to the innovate.it-server wiki!
 
 `{ `
 `"city": "city",`
+**/*OR*/**
 `"creator": "creator"`
 `}`
 
