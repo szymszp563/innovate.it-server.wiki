@@ -68,3 +68,10 @@ results in JSON property imageIds
 reutrns json with string name and string data
 results in JSON property imageDto
 
+LIKE:
+
+`GET api/investition/like/{investitionId}/{username}`
+
+DISLIKE:
+
+`GET api/investition/dislike/{investitionId}/{username}`
