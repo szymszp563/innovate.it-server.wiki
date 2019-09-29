@@ -17,16 +17,16 @@ users
 
 EXAMPLE APPLIES FOR ALL TABLES:
 
-for INVESTITIONS:
+for investition**s**:
 
-`POST /api/basic/investition**s** //add new investition`
+`POST /api/basic/investitions //add new investition`
 
-`GET /api/basic/investition**s** //read list of investitions`
+`GET /api/basic/investitions  //read list of investitions`
 
-`GET /api/basic/investition**s**/{investitionId} //read a single investition`
+`GET /api/basic/investitions /{investitionId} //read a single investition`
 
-`PUT /api/basic/investition**s**/{investitionId} //update a single investition`
+`PUT /api/basic/investitions /{investitionId} //update a single investition`
 
-`DELETE /api/basic/investition**s**/{investitionId} //delete a single investition`
+`DELETE /api/basic/investitions /{investitionId} //delete a single investition`
 
 
