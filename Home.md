@@ -53,6 +53,9 @@ Welcome to the innovate.it-server wiki!
 **Get investitions graded by user:**
 `GET /api/investitions/{username}`
 
+**Get investitions not graded by user:**
+`GET /api/investitions/notliked/{username}
+
 **Get all investition categories**
 `GET /api/investitions/allCategories`
 
