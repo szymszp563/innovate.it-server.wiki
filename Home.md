@@ -21,6 +21,9 @@ Welcome to the innovate.it-server wiki!
 
     `"description": "desc",`
 
+    `"shortDescription": "short-desc",`
+
+    `"category": "SHOPPING",`
 
     `"images": [{ "name": "name",`
 
@@ -52,6 +55,9 @@ Welcome to the innovate.it-server wiki!
 
 **Get all investition categories**
 `GET /api/investitions/allCategories`
+
+**Get all investitions with grades of specified user**
+`GET /api/investitions/{username}`
 
 **Get image ids list for investition:**
 `GET /urls/images/{investition_id}` 
