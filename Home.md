@@ -50,6 +50,9 @@ Welcome to the innovate.it-server wiki!
 **Get investitions graded by user:**
 `GET /api/investitions/{username}`
 
+**Get all investition categories**
+`GET /api/investitions/allCategories`
+
 **Get image ids list for investition:**
 `GET /urls/images/{investition_id}` 
 results in JSON property imageIds
