@@ -38,4 +38,6 @@ sort by lastName (ascending is default): `/api/basic/employees?sort=lastName`
 
 sort by firstName descending: `/api/basic/employees?sort=firstName,desc`
 
-sort by first firstName next lastName, ascending: `/api/basic/employees?sort=firstName,lastName,asc`
+sort by first firstName next lastName, ascending:
+
+ `/api/basic/employees?sort=firstName,lastName,asc`
